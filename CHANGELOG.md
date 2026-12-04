@@ -1,0 +1,8 @@
+# Changelog
+
+Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Added
+- Repository scaffold: package skeleton, typed settings, CI, issue and PR templates.
