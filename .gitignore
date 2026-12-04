@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Secrets and local config
+.env
+
+# Downloaded documents and built indexes (recreated by scripts)
+data/raw/
+data/processed/
+data/index/
+chroma/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
